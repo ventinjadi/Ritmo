@@ -1,4 +1,4 @@
-const CACHE='ritmo-v6';
+const CACHE='ritmo-v7';
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(async c=>{for(const path of ['./index.html','./manifest.webmanifest','./icon.svg','./icon-192.png','./icon-512.png']){const res=await fetch(path,{cache:'reload'});if(!res.ok)throw Error(path);await c.put(path,res)}}).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('ritmo-')&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
 self.addEventListener('fetch',e=>{if(e.request.method!=='GET'||new URL(e.request.url).origin!==location.origin)return;
