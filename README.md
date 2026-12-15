@@ -1,4 +1,4 @@
 # Ritmo
 PWA estático, em português, para metas e planejamento físico. Hospede os arquivos em HTTPS (GitHub Pages). Dados ficam no armazenamento local; exporte backups em Configurações. Importe o JSON pessoal separadamente; não publique dados pessoais.
 
-Metas anuais, mensais e semanais independentes. Cronômetro usa áudio e vibração quando disponíveis; execução em segundo plano depende do navegador. Miniaturas do Hevy exigem conexão. Samsung Health e Supabase ainda não estão integrados. Calorias ativas diárias informadas substituem o total de exercícios para evitar duplicação; estimativas de passos aparecem separadamente.
+Metas anuais, mensais e semanais independentes. O cronômetro guarda a hora de término no aparelho e continua certo mesmo se o celular encerrar o app; com os avisos ativados, a função `ritmo-descanso` (Supabase) manda uma notificação push no fim do descanso e a cada troca do alongamento. Miniaturas do Hevy exigem conexão. Samsung Health e Supabase ainda não estão integrados. Calorias ativas diárias informadas substituem o total de exercícios para evitar duplicação; estimativas de passos aparecem separadamente.
